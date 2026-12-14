@@ -1,0 +1,3 @@
+[workspace]
+members = ["rum", "bitpack"]
+resolver = "2"
